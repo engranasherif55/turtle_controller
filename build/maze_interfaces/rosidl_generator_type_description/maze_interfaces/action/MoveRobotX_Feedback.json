@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "maze_interfaces/action/MoveRobotX_Feedback",
+      "fields": [
+        {
+          "name": "current_distance",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "maze_interfaces/action/MoveRobotX_Feedback",
+      "hash_string": "RIHS01_859b1944994330efb586db9b952953c7a2664d165f55948dc0dd11f5bad6486f"
+    }
+  ]
+}

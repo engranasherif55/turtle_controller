@@ -1,0 +1,522 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "maze_interfaces/action/RotateRobotYaw",
+      "fields": [
+        {
+          "name": "goal",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Goal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Result"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Feedback"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "send_goal_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "get_result_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback_message",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/RotateRobotYaw_FeedbackMessage"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "builtin_interfaces/msg/Time",
+        "fields": [
+          {
+            "name": "sec",
+            "type": {
+              "type_id": 6,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "nanosec",
+            "type": {
+              "type_id": 7,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_Feedback",
+        "fields": [
+          {
+            "name": "current_yaw",
+            "type": {
+              "type_id": 11,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_FeedbackMessage",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "feedback",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Feedback"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Response",
+        "fields": [
+          {
+            "name": "status",
+            "type": {
+              "type_id": 2,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "result",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Result"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_Goal",
+        "fields": [
+          {
+            "name": "yaw",
+            "type": {
+              "type_id": 11,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_Result",
+        "fields": [
+          {
+            "name": "success",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "goal",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "maze_interfaces/action/RotateRobotYaw_Goal"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Response",
+        "fields": [
+          {
+            "name": "accepted",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "service_msgs/msg/ServiceEventInfo",
+        "fields": [
+          {
+            "name": "event_type",
+            "type": {
+              "type_id": 3,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "client_gid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "sequence_number",
+            "type": {
+              "type_id": 8,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "unique_identifier_msgs/msg/UUID",
+        "fields": [
+          {
+            "name": "uuid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw",
+      "hash_string": "RIHS01_1b5ba46c9e284c6a5b1713d73e42bc4426082def3322d39a75a6c38734aa2c96"
+    },
+    {
+      "type_name": "builtin_interfaces/msg/Time",
+      "hash_string": "RIHS01_b106235e25a4c5ed35098aa0a61a3ee9c9b18d197f398b0e4206cea9acf9c197"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_Feedback",
+      "hash_string": "RIHS01_4575fc1f6a13587493654e5a7378655e269c8e06e7362d1b1a0659d3101b1036"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_FeedbackMessage",
+      "hash_string": "RIHS01_fbcd384e86f6569c44fdaf25919acce2fef3d6a23667926374c72131191e6a5f"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult",
+      "hash_string": "RIHS01_85c9f90b03ca6480d4881739cd9c35ba792c80ad8c10aab78f65ca88e8ed41a4"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Event",
+      "hash_string": "RIHS01_47238197f1a163e3afd82dda59cd8f534678a9c52eda69beb5d9fd411be5d162"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Request",
+      "hash_string": "RIHS01_c1a5f7d23533677dfbf5d8162abde130b8f00f118f934001717e3ca295bb3570"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_GetResult_Response",
+      "hash_string": "RIHS01_e079f32d71cfeba9d7354aaf57f5f9cbf9da36f3579c506e986a8f48854de79c"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_Goal",
+      "hash_string": "RIHS01_3aaa44f61ece39dc444729ea0651f516b41a05f20ce970e5ff016e75d8dc1a70"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_Result",
+      "hash_string": "RIHS01_e7aff15c39e2bd88a0a1f1f86a72a50edfe579919ef67f40e8a6238cea6ece1c"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal",
+      "hash_string": "RIHS01_a6eed9229ddd3ea31a14ffbf541c2b04936d05a66ef3c70a15545051c9403105"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Event",
+      "hash_string": "RIHS01_7fe1f4bb1c99b87f3f8f9f872122837e775aa80966029f0b454371bbd4529679"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Request",
+      "hash_string": "RIHS01_7376d88ba0ac8d8deba246cbe37eafff39620783b6d9f390e9c7aec69c012a26"
+    },
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_SendGoal_Response",
+      "hash_string": "RIHS01_5f1b75fbfd42ee588364e076e530de9f1a3c4f14239db5250c49cdafd30fd72d"
+    },
+    {
+      "type_name": "service_msgs/msg/ServiceEventInfo",
+      "hash_string": "RIHS01_41bcbbe07a75c9b52bc96bfd5c24d7f0fc0a08c0cb7921b3373c5732345a6f45"
+    },
+    {
+      "type_name": "unique_identifier_msgs/msg/UUID",
+      "hash_string": "RIHS01_1b8e8aca958cbea28fe6ef60bf6c19b683c97a9ef60bb34752067d0f2f7ab437"
+    }
+  ]
+}

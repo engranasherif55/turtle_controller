@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from maze_interfaces/action/MoveRobotX.action
+// generated code does not contain a copyright notice
+
+
+module maze_interfaces {
+  module action {
+    struct MoveRobotX_Goal {
+      double distance;
+    };
+    struct MoveRobotX_Result {
+      boolean success;
+    };
+    struct MoveRobotX_Feedback {
+      double current_distance;
+    };
+  };
+};

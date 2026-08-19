@@ -1,0 +1,73 @@
+[1.612s] Invoking command in '/home/rana-sherif/ros2_ws/maze1_solver/maze_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rana-sherif/ros2_ws/build/maze_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_control build --build-base /home/rana-sherif/ros2_ws/build/maze_control/build install --record /home/rana-sherif/ros2_ws/build/maze_control/install.log --install-scripts $base/lib/maze_control --single-version-externally-managed install_data
+[1.808s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[1.808s] !!
+[1.809s] 
+[1.809s]         ********************************************************************************
+[1.809s]         Usage of dash-separated 'script-dir' will not be supported in future
+[1.809s]         versions. Please use the underscore name 'script_dir' instead.
+[1.809s] 
+[1.809s]         This deprecation is overdue, please update your project and remove deprecated
+[1.809s]         calls to avoid build errors in the future.
+[1.810s] 
+[1.810s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[1.810s]         ********************************************************************************
+[1.810s] 
+[1.810s] !!
+[1.810s]   opt = self.warn_dash_deprecation(opt, section)
+[2.036s] running egg_info
+[2.037s] creating ../../build/maze_control/maze_control.egg-info
+[2.066s] writing ../../build/maze_control/maze_control.egg-info/PKG-INFO
+[2.066s] writing dependency_links to ../../build/maze_control/maze_control.egg-info/dependency_links.txt
+[2.066s] writing entry points to ../../build/maze_control/maze_control.egg-info/entry_points.txt
+[2.066s] writing requirements to ../../build/maze_control/maze_control.egg-info/requires.txt
+[2.066s] writing top-level names to ../../build/maze_control/maze_control.egg-info/top_level.txt
+[2.066s] writing manifest file '../../build/maze_control/maze_control.egg-info/SOURCES.txt'
+[2.123s] reading manifest file '../../build/maze_control/maze_control.egg-info/SOURCES.txt'
+[2.124s] writing manifest file '../../build/maze_control/maze_control.egg-info/SOURCES.txt'
+[2.124s] running build
+[2.125s] running build_py
+[2.125s] creating /home/rana-sherif/ros2_ws/build/maze_control/build
+[2.125s] creating /home/rana-sherif/ros2_ws/build/maze_control/build/lib
+[2.125s] creating /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.125s] copying maze_control/__init__.py -> /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.125s] copying maze_control/wall_retraction_service.py -> /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.125s] copying maze_control/maze_timer_node.py -> /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.126s] copying maze_control/gate_service_server.py -> /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.126s] copying maze_control/wall_controller.py -> /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control
+[2.126s] running install
+[2.132s] running install_lib
+[2.158s] creating /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.158s] copying /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control/__init__.py -> /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.158s] copying /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control/wall_retraction_service.py -> /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.159s] copying /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control/maze_timer_node.py -> /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.159s] copying /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control/gate_service_server.py -> /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.159s] copying /home/rana-sherif/ros2_ws/build/maze_control/build/lib/maze_control/wall_controller.py -> /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control
+[2.160s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control/__init__.py to __init__.cpython-312.pyc
+[2.160s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control/wall_retraction_service.py to wall_retraction_service.cpython-312.pyc
+[2.161s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control/maze_timer_node.py to maze_timer_node.cpython-312.pyc
+[2.162s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control/gate_service_server.py to gate_service_server.cpython-312.pyc
+[2.162s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control/wall_controller.py to wall_controller.cpython-312.pyc
+[2.163s] running install_data
+[2.163s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/ament_index
+[2.163s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/ament_index/resource_index
+[2.163s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/ament_index/resource_index/packages
+[2.163s] copying resource/maze_control -> /home/rana-sherif/ros2_ws/install/maze_control/share/ament_index/resource_index/packages
+[2.163s] copying package.xml -> /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control
+[2.164s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/launch
+[2.164s] copying launch/maze_simulation_tb3.launch.py -> /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/launch
+[2.164s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/worlds
+[2.164s] copying worlds/maze_world.sdf -> /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/worlds
+[2.164s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/config
+[2.164s] copying config/bridge_config.yaml -> /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/config
+[2.164s] copying config/gui.config -> /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/config
+[2.164s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/models
+[2.164s] creating /home/rana-sherif/ros2_ws/install/maze_control/share/maze_control/models/simple_robot
+[2.164s] running install_egg_info
+[2.191s] Copying ../../build/maze_control/maze_control.egg-info to /home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages/maze_control-0.1.0-py3.12.egg-info
+[2.192s] running install_scripts
+[2.340s] Installing gate_service_server script to /home/rana-sherif/ros2_ws/install/maze_control/lib/maze_control
+[2.340s] Installing maze_timer_node script to /home/rana-sherif/ros2_ws/install/maze_control/lib/maze_control
+[2.340s] Installing wall_controller script to /home/rana-sherif/ros2_ws/install/maze_control/lib/maze_control
+[2.340s] Installing wall_retraction_service script to /home/rana-sherif/ros2_ws/install/maze_control/lib/maze_control
+[2.340s] writing list of installed files to '/home/rana-sherif/ros2_ws/build/maze_control/install.log'
+[2.371s] Invoked command in '/home/rana-sherif/ros2_ws/maze1_solver/maze_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rana-sherif/ros2_ws/build/maze_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rana-sherif/ros2_ws/install/maze_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_control build --build-base /home/rana-sherif/ros2_ws/build/maze_control/build install --record /home/rana-sherif/ros2_ws/build/maze_control/install.log --install-scripts $base/lib/maze_control --single-version-externally-managed install_data

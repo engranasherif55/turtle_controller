@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_Feedback",
+      "fields": [
+        {
+          "name": "current_yaw",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "maze_interfaces/action/RotateRobotYaw_Feedback",
+      "hash_string": "RIHS01_4575fc1f6a13587493654e5a7378655e269c8e06e7362d1b1a0659d3101b1036"
+    }
+  ]
+}

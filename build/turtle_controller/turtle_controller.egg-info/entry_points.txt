@@ -1,0 +1,2 @@
+[console_scripts]
+controller_node = turtle_controller.controller_node:main

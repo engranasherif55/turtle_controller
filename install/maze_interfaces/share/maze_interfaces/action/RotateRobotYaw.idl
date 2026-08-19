@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from maze_interfaces/action/RotateRobotYaw.action
+// generated code does not contain a copyright notice
+
+
+module maze_interfaces {
+  module action {
+    struct RotateRobotYaw_Goal {
+      double yaw;
+    };
+    struct RotateRobotYaw_Result {
+      boolean success;
+    };
+    struct RotateRobotYaw_Feedback {
+      double current_yaw;
+    };
+  };
+};

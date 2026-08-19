@@ -1,0 +1,2 @@
+[console_scripts]
+action_server = robot_control.action_server:main

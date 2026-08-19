@@ -1,0 +1,8 @@
+{
+  "package_name": "maze_interfaces",
+  "non_idl_tuples": [
+    "/home/rana-sherif/ros2_ws/maze1_solver/maze_interfaces:action/MoveRobotX.action",
+    "/home/rana-sherif/ros2_ws/maze1_solver/maze_interfaces:action/RotateRobotYaw.action",
+    "/home/rana-sherif/ros2_ws/maze1_solver/maze_interfaces:srv/CheckDoor.srv"
+  ]
+}

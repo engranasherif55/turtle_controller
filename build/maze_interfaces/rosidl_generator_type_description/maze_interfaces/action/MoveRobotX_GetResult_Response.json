@@ -1,0 +1,56 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "maze_interfaces/action/MoveRobotX_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "maze_interfaces/action/MoveRobotX_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "maze_interfaces/action/MoveRobotX_Result",
+        "fields": [
+          {
+            "name": "success",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "maze_interfaces/action/MoveRobotX_GetResult_Response",
+      "hash_string": "RIHS01_3cda91690328acbc0553dbb90a4b969ebbfe31d4c74a8d08b42966986a8c3083"
+    },
+    {
+      "type_name": "maze_interfaces/action/MoveRobotX_Result",
+      "hash_string": "RIHS01_964d3a21f5aa1238ab5f0153f51c24770709f17eb8c66843dd3f14595b98e593"
+    }
+  ]
+}

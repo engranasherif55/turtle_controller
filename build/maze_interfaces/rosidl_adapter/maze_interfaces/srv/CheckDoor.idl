@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from maze_interfaces/srv/CheckDoor.srv
+// generated code does not contain a copyright notice
+
+
+module maze_interfaces {
+  module srv {
+    struct CheckDoor_Request {
+      string door_name;
+    };
+    struct CheckDoor_Response {
+      boolean is_open;
+
+      string message;
+    };
+  };
+};

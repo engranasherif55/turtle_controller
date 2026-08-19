@@ -1,0 +1,38 @@
+[0.739s] Invoking command in '/home/rana-sherif/ros2_ws/maze1_solver/maze_robo': AMENT_PREFIX_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rana-sherif/ros2_ws/build/maze_robo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages:/home/rana-sherif/ros2_ws/install/maze_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_robo build --build-base /home/rana-sherif/ros2_ws/build/maze_robo/build install --record /home/rana-sherif/ros2_ws/build/maze_robo/install.log --install-scripts $base/lib/maze_robo --single-version-externally-managed install_data
+[0.991s] running egg_info
+[0.991s] creating ../../build/maze_robo/maze_robo.egg-info
+[1.011s] writing ../../build/maze_robo/maze_robo.egg-info/PKG-INFO
+[1.011s] writing dependency_links to ../../build/maze_robo/maze_robo.egg-info/dependency_links.txt
+[1.012s] writing entry points to ../../build/maze_robo/maze_robo.egg-info/entry_points.txt
+[1.012s] writing requirements to ../../build/maze_robo/maze_robo.egg-info/requires.txt
+[1.012s] writing top-level names to ../../build/maze_robo/maze_robo.egg-info/top_level.txt
+[1.012s] writing manifest file '../../build/maze_robo/maze_robo.egg-info/SOURCES.txt'
+[1.052s] reading manifest file '../../build/maze_robo/maze_robo.egg-info/SOURCES.txt'
+[1.053s] writing manifest file '../../build/maze_robo/maze_robo.egg-info/SOURCES.txt'
+[1.053s] running build
+[1.053s] running build_py
+[1.053s] creating /home/rana-sherif/ros2_ws/build/maze_robo/build
+[1.053s] creating /home/rana-sherif/ros2_ws/build/maze_robo/build/lib
+[1.053s] creating /home/rana-sherif/ros2_ws/build/maze_robo/build/lib/maze_robo
+[1.053s] copying maze_robo/__init__.py -> /home/rana-sherif/ros2_ws/build/maze_robo/build/lib/maze_robo
+[1.053s] copying maze_robo/maze_node.py -> /home/rana-sherif/ros2_ws/build/maze_robo/build/lib/maze_robo
+[1.053s] running install
+[1.059s] running install_lib
+[1.079s] creating /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo
+[1.079s] copying /home/rana-sherif/ros2_ws/build/maze_robo/build/lib/maze_robo/__init__.py -> /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo
+[1.079s] copying /home/rana-sherif/ros2_ws/build/maze_robo/build/lib/maze_robo/maze_node.py -> /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo
+[1.080s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo/__init__.py to __init__.cpython-312.pyc
+[1.080s] byte-compiling /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo/maze_node.py to maze_node.cpython-312.pyc
+[1.081s] running install_data
+[1.081s] creating /home/rana-sherif/ros2_ws/install/maze_robo/share/ament_index
+[1.081s] creating /home/rana-sherif/ros2_ws/install/maze_robo/share/ament_index/resource_index
+[1.082s] creating /home/rana-sherif/ros2_ws/install/maze_robo/share/ament_index/resource_index/packages
+[1.082s] copying resource/maze_robo -> /home/rana-sherif/ros2_ws/install/maze_robo/share/ament_index/resource_index/packages
+[1.082s] copying package.xml -> /home/rana-sherif/ros2_ws/install/maze_robo/share/maze_robo
+[1.082s] running install_egg_info
+[1.103s] Copying ../../build/maze_robo/maze_robo.egg-info to /home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages/maze_robo-0.0.0-py3.12.egg-info
+[1.103s] running install_scripts
+[1.229s] Installing action_client script to /home/rana-sherif/ros2_ws/install/maze_robo/lib/maze_robo
+[1.230s] Installing maze_node script to /home/rana-sherif/ros2_ws/install/maze_robo/lib/maze_robo
+[1.230s] writing list of installed files to '/home/rana-sherif/ros2_ws/build/maze_robo/install.log'
+[1.251s] Invoked command in '/home/rana-sherif/ros2_ws/maze1_solver/maze_robo' returned '0': AMENT_PREFIX_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/rana-sherif/ros2_ws/install/maze_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rana-sherif/ros2_ws/build/maze_robo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rana-sherif/ros2_ws/install/maze_robo/lib/python3.12/site-packages:/home/rana-sherif/ros2_ws/install/maze_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_robo build --build-base /home/rana-sherif/ros2_ws/build/maze_robo/build install --record /home/rana-sherif/ros2_ws/build/maze_robo/install.log --install-scripts $base/lib/maze_robo --single-version-externally-managed install_data

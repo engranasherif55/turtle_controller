@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "maze_interfaces/action/MoveRobotX_Goal",
+      "fields": [
+        {
+          "name": "distance",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "maze_interfaces/action/MoveRobotX_Goal",
+      "hash_string": "RIHS01_64b568aefc84a7b11c82a3226b79907d054b995ac589a0784d0bab26bc4bdd6d"
+    }
+  ]
+}
